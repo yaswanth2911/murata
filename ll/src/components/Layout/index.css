@@ -1,0 +1,28 @@
+.layout-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8fafc;
+}
+
+.layout-content {
+  display: flex;
+  flex: 1;
+  min-height: calc(100vh - 70px);
+}
+
+.page-content {
+  flex: 1;
+  padding: 24px;
+  background-color: #f8fafc;
+}
+
+@media screen and (max-width: 900px) {
+  .layout-content {
+    flex-direction: column;
+  }
+
+  .page-content {
+    padding: 16px;
+  }
+}

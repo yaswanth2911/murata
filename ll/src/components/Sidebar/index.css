@@ -1,0 +1,37 @@
+.sidebar {
+  width: 240px;
+  min-height: calc(100vh - 70px);
+  background-color: #0f172a;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-item {
+  text-decoration: none;
+  color: white;
+  padding: 16px 20px;
+  transition: 0.3s;
+}
+
+.menu-item:hover {
+  background-color: #334155;
+}
+
+.active {
+  background-color: #2563eb;
+}
+@media screen and (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .menu-item {
+    flex: 1;
+    text-align: center;
+  }
+}
